@@ -1,4 +1,5 @@
 Welcome to the YouTubeAdultFilter wiki!
+
 Following keywords are blocked in YouTube that are not safe fro your child
 * ahole
 * anus
